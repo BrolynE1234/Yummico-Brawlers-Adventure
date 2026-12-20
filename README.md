@@ -40,8 +40,8 @@ Pick your Yummico and go and get them back.
 
 | | |
 |---|---|
-| ![A level](screenshots/level.jpg) | ![A boss](screenshots/boss.jpg) |
-| ![The Shadow boss](screenshots/shadow.jpg) | ![The shop](screenshots/shop.jpg) |
+| ![A level](level.jpg) | ![A boss](boss.jpg) |
+| ![The Shadow boss](shadow.jpg) | ![The shop](shop.jpg) |
 
 ## Saving
 
