@@ -9,7 +9,7 @@ Pick your Yummico and go and get them back.
 
 ## Play
 
-**Play it here:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+**Play it here:** https://brolyne1234.github.io/Yummico-Brawlers-Adventure/
 
 (Change the link above to your own once GitHub Pages is switched on.)
 
