@@ -9,7 +9,7 @@ Pick your Yummico and go and get them back.
 
 ## Play
 
-**Play it here:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+**Play it here:** https://brolyne1234.github.io/Yummico-Brawlers-Adventure/
 
 (Change the link above to your own once GitHub Pages is switched on.)
 
@@ -56,8 +56,8 @@ To change the buttons, hold BACK / SELECT for a second (or click the small contr
 
 | | |
 |---|---|
-| ![A level](screenshots/level.jpg) | ![A boss](screenshots/boss.jpg) |
-| ![The Shadow boss](screenshots/shadow.jpg) | ![The shop](screenshots/shop.jpg) |
+| ![A level](level.jpg) | ![A boss](boss.jpg) |
+| ![The Shadow boss](shadow.jpg) | ![The shop](shop.jpg) |
 
 ## Saving
 
