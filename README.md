@@ -9,7 +9,7 @@ Pick your Yummico and go and get them back.
 
 ## Play
 
-**Play it here:** https://brolyne1234.github.io/Yummico-Brawlers-Adventure/
+**Play it here:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
 
 (Change the link above to your own once GitHub Pages is switched on.)
 
@@ -32,16 +32,32 @@ Pick your Yummico and go and get them back.
 | Player 2 | Left / Right | Up | Down | , | . | / |
 
 - Press jump again in the air for a double jump.
+- Players 2, 3 and 4 join on the fighter screen by pressing any of their own keys (player 3: J L I K 8 9 0, player 4: F H T G V B N).
 - With a power-up, punch, kick, down + punch and punch in the air become power moves.
 - Menus: mouse or touch to pick, Space to confirm, M to go back.
 - The shop is on the Extras screen (press S there).
+
+### Controllers
+
+Plug in a controller, or pair a Bluetooth one, and press a button. The first controller is player 1, the second is player 2, and so on (up to four). BACK / SELECT moves a controller to the next player.
+
+| | In a level | In menus |
+|---|---|---|
+| Stick / d-pad | Move, climb, duck | Stick moves a pointer, d-pad picks |
+| A | Jump | Click the pointer, or confirm |
+| X | Punch | |
+| B | Kick | Back |
+| Y, bumpers, triggers | Dodge roll (left bumper and trigger: kick) | |
+| START | | Confirm |
+
+To change the buttons, hold BACK / SELECT for a second (or click the small controller button in the top corner). Each controller keeps its own buttons.
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![A level](level.jpg) | ![A boss](boss.jpg) |
-| ![The Shadow boss](shadow.jpg) | ![The shop](shop.jpg) |
+| ![A level](screenshots/level.jpg) | ![A boss](screenshots/boss.jpg) |
+| ![The Shadow boss](screenshots/shadow.jpg) | ![The shop](screenshots/shop.jpg) |
 
 ## Saving
 
